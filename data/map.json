@@ -92,28 +92,27 @@
       "speaker": null,
       "claimed": true,
       "color": "#5dade2",
-      "turn": false,
-      "faction_id": null,
-      "homesystem": null,
-      "wiki": null,
-      "reference_url": null,
-      "icon_url": null,
+      "turn": true,
+      "faction_id": "naazrokha",
+      "homesystem": "57",
+      "wiki": "https://twilight-imperium.fandom.com/wiki/The_Naaz-Rokha_Alliance",
+      "reference_url": "https://milty.shenanigans.be/img/reference/r_naazrokha.jpg",
+      "icon_url": "https://milty.shenanigans.be/img/factions/ti_naazrokha.png",
       "position": null
     },
     {
       "order": 7,
       "name": "Ruben",
-      "faction": null,
-      "slice": null,
+      "faction": "The Yssaril Tribes",
+      "slice": 5,
       "speaker": null,
       "claimed": true,
       "color": "#f1c40f",
-      "turn": true,
-      "faction_id": null,
-      "homesystem": null,
-      "wiki": null,
-      "reference_url": null,
-      "icon_url": null,
+      "faction_id": "yssaril",
+      "homesystem": "15",
+      "wiki": "https://twilight-imperium.fandom.com/wiki/The_Yssaril_Tribes",
+      "reference_url": "https://milty.shenanigans.be/img/reference/r_yssaril.jpg",
+      "icon_url": "https://milty.shenanigans.be/img/factions/ti_yssaril.png",
       "position": null
     }
   ],
@@ -201,7 +200,7 @@
     {
       "key": "mountain",
       "name": "Mountain Fortress",
-      "color": "#27ae60",
+      "color": "#f1c40f",
       "q": 5,
       "r": 4,
       "adjacent": [
@@ -214,10 +213,10 @@
       ],
       "resources": 9,
       "influence": 9,
-      "player": null,
-      "faction": null,
+      "player": "Ruben",
+      "faction": "The Yssaril Tribes",
       "speaker": null,
-      "slice": null
+      "slice": 5
     },
     {
       "key": "lava",
@@ -1838,22 +1837,41 @@
       "tts_index": 189
     },
     {
-      "tile_id": "0",
+      "tile_id": "15",
       "type": "green",
       "set": null,
       "wormhole": null,
       "anomaly": null,
       "hyperlanes": [],
-      "planets": [],
+      "planets": [
+        {
+          "name": "Retillion",
+          "resources": 2,
+          "influence": 3,
+          "trait": "",
+          "legendary": false,
+          "legendary_text": "",
+          "specialties": []
+        },
+        {
+          "name": "Shalloq",
+          "resources": 1,
+          "influence": 2,
+          "trait": "",
+          "legendary": false,
+          "legendary_text": "",
+          "specialties": []
+        }
+      ],
       "stations": [],
-      "resources": 0,
-      "influence": 0,
+      "resources": 3,
+      "influence": 5,
       "optimal_resources": 0.0,
-      "optimal_influence": 0.0,
+      "optimal_influence": 5.0,
       "specialties": [],
       "legendaries": [],
       "system_label": "Mountain Fortress",
-      "image_url": "https://milty.shenanigans.be/img/tiles/ST_0.png",
+      "image_url": "https://milty.shenanigans.be/img/tiles/ST_15.png",
       "q": 5,
       "r": 4,
       "s": -9,
@@ -1865,10 +1883,10 @@
       "is_hyperlane": false,
       "position": "Mountain Fortress",
       "position_key": "mountain",
-      "color": "#27ae60",
-      "player": null,
+      "color": "#f1c40f",
+      "player": "Ruben",
       "seat": null,
-      "faction": null,
+      "faction": "The Yssaril Tribes",
       "neighbor_labels": [
         "27",
         "34",
@@ -3395,8 +3413,8 @@
       "homesystem": "15",
       "icon_url": "https://milty.shenanigans.be/img/factions/ti_yssaril.png",
       "reference_url": "https://milty.shenanigans.be/img/reference/r_yssaril.jpg",
-      "picked": false,
-      "picked_by": null
+      "picked": true,
+      "picked_by": "Ruben"
     },
     {
       "name": "The Federation of Sol",
@@ -3435,8 +3453,8 @@
       "homesystem": "57",
       "icon_url": "https://milty.shenanigans.be/img/factions/ti_naazrokha.png",
       "reference_url": "https://milty.shenanigans.be/img/reference/r_naazrokha.jpg",
-      "picked": false,
-      "picked_by": null
+      "picked": true,
+      "picked_by": "Arie"
     }
   ]
 }
