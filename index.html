@@ -182,6 +182,17 @@
       if (hex.is_home) return hex.position;
       return hex.system_label;
     }
+    function factionWiki(name) {
+      if (!name) return "";
+      const player = (data.players || []).find(p => p.faction === name);
+      const faction = (data.factions || []).find(f => f.name === name);
+      return (player && player.wiki) || (faction && faction.wiki) || "";
+    }
+    function factionLink(name) {
+      const wiki = factionWiki(name);
+      if (!wiki) return name;
+      return `<a href="${wiki}" target="_blank" rel="noreferrer">${name}</a>`;
+    }
 
     function fitView() {
       const pts = data.hexes.map(h => pixel(h.q, h.r));
@@ -403,9 +414,10 @@
         const skipText = skips.length ? `${skips.map(key => SKIP[key].name).join(", ")} tech skip` : "no tech skip";
         el.innerHTML = `
           <h3>${p.name}</h3>
-          <div class="where">${p.player ? `${p.player}${p.faction ? " · " + p.faction : ""}${p.speaker === 0 ? " · Speaker" : p.speaker != null ? " · " + (p.speaker + 1) : ""}` : "Open"}</div>
+          <div class="where">${p.player ? `${p.player}${p.faction ? " · " + factionLink(p.faction) : ""}${p.speaker === 0 ? " · Speaker" : p.speaker != null ? " · " + (p.speaker + 1) : ""}` : "Open"}</div>
           <div class="where">${p.resources} resources / ${p.influence} influence next door / ${skipText}</div>
           <p class="adj">${adjacent.join(" · ")}</p>`;
+        el.querySelectorAll("a").forEach(a => a.addEventListener("click", e => e.stopPropagation()));
         el.addEventListener("click", () => {
           const next = { kind: "position", key: p.name };
           focus = sameFocus(focus, next) ? null : next;
@@ -428,7 +440,7 @@
         <dl>
           <dt>Tile</dt><dd>${hex.tile_id}${hex.is_home ? " · home" : ""}${hex.is_mecatol ? " · Mecatol" : ""}</dd>
           ${hex.position ? `<dt>Position</dt><dd>${hex.position}</dd>` : ""}
-          ${hex.player ? `<dt>Player</dt><dd>${hex.player}${hex.faction ? " · " + hex.faction : ""}${hex.seat ? " · " + hex.seat : ""}</dd>` : ""}
+          ${hex.player ? `<dt>Player</dt><dd>${hex.player}${hex.faction ? " · " + factionLink(hex.faction) : ""}${hex.seat ? " · " + hex.seat : ""}</dd>` : ""}
           <dt>Coordinate</dt><dd>${hex.q},${hex.r}</dd>
           <dt>Value</dt><dd>${hex.resources}/${hex.influence} (optimal ${hex.optimal_resources}/${hex.optimal_influence})</dd>
           ${hexSkips(hex).length ? `<dt>Tech skip</dt><dd>${hexSkips(hex).map(key => SKIP[key].name).join(", ")}</dd>` : ""}
@@ -448,7 +460,7 @@
         .sort((a, b) => (a.speaker ?? 99) - (b.speaker ?? 99) || a.order - b.order)
         .map(p => {
           const seat = p.speaker === 0 ? "Speaker" : p.speaker != null ? String(p.speaker + 1) : "seat open";
-          return `${p.order}. ${p.name}${p.faction ? " · " + p.faction : ""}${p.slice ? " · slice " + p.slice : ""} · ${seat}${p.turn ? " · to play" : ""}`;
+          return `${p.order}. ${p.name}${p.faction ? " · " + factionLink(p.faction) : ""}${p.slice ? " · slice " + p.slice : ""} · ${seat}${p.turn ? " · to play" : ""}`;
         })
         .join("<br>");
       const open = (data.factions || []).filter(f => !f.picked);
