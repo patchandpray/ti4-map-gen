@@ -24,7 +24,7 @@ tts_index,q,r,s,ring,tile_id,system_label,position,planets,stations,resources,in
 145,3,4,-7,7,0,Why Can't I Hold All,Why Can't I Hold All,,,0,0,0.0,0.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_0.png
 146,2,5,-7,7,76,Rigel I / Rigel II / Rigel III,,Rigel I 0/1 hazardous; Rigel II 1/2 industrial; Rigel III 1/1 industrial tech:biotic,,2,4,0.5,3.5,,,biotic,,blue,PoK,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_76.png
 147,1,6,-7,7,61,Ang,,Ang 2/0 industrial tech:warfare,,2,0,2.0,0.0,,,warfare,,blue,PoK,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_61.png
-148,0,7,-7,7,0,Final Frontier,Final Frontier,,,0,0,0.0,0.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_0.png
+148,0,7,-7,7,57,Final Frontier,Final Frontier,Naazir 2/1; Rokha 1/2,,3,3,2.0,2.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_57.png
 185,8,0,-8,8,33,Corneeq / Resulon,,Corneeq 1/2 cultural; Resulon 2/0 cultural,,3,2,2.0,2.0,,,,,blue,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_33.png
 186,7,1,-8,8,44,asteroid-field,,,,0,0,0.0,0.0,,asteroid-field,,,red,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_44.png
 187,6,2,-8,8,90B,Hyperlane,,,,0,0,0.0,0.0,,,,,hyperlane,PoK,false,false,true,1,https://milty.shenanigans.be/img/tiles/ST_90B.png
