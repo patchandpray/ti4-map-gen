@@ -57,6 +57,6 @@ tts_index,q,r,s,ring,tile_id,system_label,position,planets,stations,resources,in
 361,3,8,-11,11,39,alpha wormhole,,,,0,0,0.0,0.0,alpha,,,,red,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_39.png
 425,8,4,-12,12,86A,Hyperlane,,,,0,0,0.0,0.0,,,,,hyperlane,PoK,false,false,true,5,https://milty.shenanigans.be/img/tiles/ST_86A.png
 426,7,5,-12,12,73,Cealdri / Xanhact,,Cealdri 0/2 cultural tech:cybernetic; Xanhact 0/1 hazardous,,0,3,0.0,3.0,,,cybernetic,,blue,PoK,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_73.png
-427,6,6,-12,12,0,The Floor is Lava,The Floor is Lava,,,0,0,0.0,0.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_0.png
+427,6,6,-12,12,7,The Floor is Lava,The Floor is Lava,Winnu 3/4,,3,4,0.0,4.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_7.png
 428,5,7,-12,12,38,Abyz / Fria,,Abyz 3/0 hazardous; Fria 2/0 hazardous,,5,0,5.0,0.0,,,,,blue,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_38.png
 429,4,8,-12,12,77,Empty space,,,,0,0,0.0,0.0,,,,,red,PoK,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_77.png
