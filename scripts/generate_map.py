@@ -68,8 +68,8 @@ PLAYERS = [
     {"order": 2, "name": "Sander", "faction": "The Ghosts of Creuss", "slice": None, "speaker": None, "claimed": True, "color": "#e84393"},
     {"order": 3, "name": "Rens", "faction": None, "slice": 4, "speaker": None, "claimed": False, "color": "#e67e22"},
     {"order": 4, "name": "Lars", "faction": "The L1z1x Mindnet", "slice": None, "speaker": None, "claimed": True, "color": "#ecf0f1"},
-    {"order": 5, "name": "Tim", "faction": "The Winnu", "slice": None, "speaker": None, "claimed": True, "color": "#2ecc71"},
-    {"order": 6, "name": "Arie", "faction": "The Naaz-Rokha Alliance", "slice": None, "speaker": None, "claimed": True, "color": "#5dade2", "turn": True},
+    {"order": 5, "name": "Tim", "faction": "The Winnu", "slice": None, "speaker": None, "claimed": True, "color": "#2ecc71", "turn": True},
+    {"order": 6, "name": "Arie", "faction": "The Naaz-Rokha Alliance", "slice": 6, "speaker": None, "claimed": True, "color": "#5dade2"},
     {"order": 7, "name": "Ruben", "faction": "The Yssaril Tribes", "slice": 5, "speaker": None, "claimed": True, "color": "#f1c40f"},
 ]
 

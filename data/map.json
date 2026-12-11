@@ -77,6 +77,7 @@
       "speaker": null,
       "claimed": true,
       "color": "#2ecc71",
+      "turn": true,
       "faction_id": "winnu",
       "homesystem": "7",
       "wiki": "https://twilight-imperium.fandom.com/wiki/The_Winnu",
@@ -88,11 +89,10 @@
       "order": 6,
       "name": "Arie",
       "faction": "The Naaz-Rokha Alliance",
-      "slice": null,
+      "slice": 6,
       "speaker": null,
       "claimed": true,
       "color": "#5dade2",
-      "turn": true,
       "faction_id": "naazrokha",
       "homesystem": "57",
       "wiki": "https://twilight-imperium.fandom.com/wiki/The_Naaz-Rokha_Alliance",
@@ -240,7 +240,7 @@
     {
       "key": "frontier",
       "name": "Final Frontier",
-      "color": "#85929e",
+      "color": "#5dade2",
       "q": 0,
       "r": 7,
       "adjacent": [
@@ -251,10 +251,10 @@
       ],
       "resources": 8,
       "influence": 7,
-      "player": null,
-      "faction": null,
+      "player": "Arie",
+      "faction": "The Naaz-Rokha Alliance",
       "speaker": null,
-      "slice": null
+      "slice": 6
     }
   ],
   "hexes": [
@@ -2842,22 +2842,41 @@
       "tts_index": 427
     },
     {
-      "tile_id": "0",
+      "tile_id": "57",
       "type": "green",
       "set": null,
       "wormhole": null,
       "anomaly": null,
       "hyperlanes": [],
-      "planets": [],
+      "planets": [
+        {
+          "name": "Naazir",
+          "resources": 2,
+          "influence": 1,
+          "trait": "",
+          "legendary": false,
+          "legendary_text": "",
+          "specialties": []
+        },
+        {
+          "name": "Rokha",
+          "resources": 1,
+          "influence": 2,
+          "trait": "",
+          "legendary": false,
+          "legendary_text": "",
+          "specialties": []
+        }
+      ],
       "stations": [],
-      "resources": 0,
-      "influence": 0,
-      "optimal_resources": 0.0,
-      "optimal_influence": 0.0,
+      "resources": 3,
+      "influence": 3,
+      "optimal_resources": 2.0,
+      "optimal_influence": 2.0,
       "specialties": [],
       "legendaries": [],
       "system_label": "Final Frontier",
-      "image_url": "https://milty.shenanigans.be/img/tiles/ST_0.png",
+      "image_url": "https://milty.shenanigans.be/img/tiles/ST_57.png",
       "q": 0,
       "r": 7,
       "s": -7,
@@ -2869,10 +2888,10 @@
       "is_hyperlane": false,
       "position": "Final Frontier",
       "position_key": "frontier",
-      "color": "#85929e",
-      "player": null,
+      "color": "#5dade2",
+      "player": "Arie",
       "seat": null,
-      "faction": null,
+      "faction": "The Naaz-Rokha Alliance",
       "neighbor_labels": [
         "35",
         "59",
