@@ -34,7 +34,7 @@ tts_index,q,r,s,ring,tile_id,system_label,position,planets,stations,resources,in
 191,2,6,-8,8,46,Empty space,,,,0,0,0.0,0.0,,,,,red,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_46.png
 192,1,7,-8,8,35,Bereg / Lirta IV,,Bereg 3/1 hazardous; Lirta IV 2/3 hazardous,,5,4,3.0,3.0,,,,,blue,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_35.png
 193,0,8,-8,8,59,Archon Vail,,Archon Vail 1/3 hazardous tech:propulsion,,1,3,0.0,3.0,,,propulsion,,blue,PoK,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_59.png
-236,8,1,-9,9,0,Pain Train,Pain Train,,,0,0,0.0,0.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_0.png
+236,8,1,-9,9,6,Pain Train,Pain Train,[0.0.0] 5/0,,5,0,5.0,0.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_6.png
 237,7,2,-9,9,37,Arinam / Meer,,Arinam 1/2 industrial; Meer 0/4 hazardous tech:warfare,,1,6,0.0,6.0,,,warfare,,blue,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_37.png
 238,6,3,-9,9,36,Arnor / Lor,,Arnor 2/1 industrial; Lor 1/2 industrial,,3,3,2.0,2.0,,,,,blue,BaseGame,false,false,false,0,https://milty.shenanigans.be/img/tiles/ST_36.png
 239,5,4,-9,9,15,Mountain Fortress,Mountain Fortress,Retillion 2/3; Shalloq 1/2,,3,5,0.0,5.0,,,,,green,,true,false,false,0,https://milty.shenanigans.be/img/tiles/ST_15.png
